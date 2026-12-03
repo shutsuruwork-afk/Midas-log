@@ -1,0 +1,22 @@
+{
+  "spec": "midas-forward-v1",
+  "date": "2026-12-03",
+  "entries": [
+    {
+      "strategy_id": "baseline_benchmark_hold_1306",
+      "sha256": "63cac9123968928d282233c86e3b68df0f90c177c270d6612b22298d9fa41c0f"
+    },
+    {
+      "strategy_id": "baseline_equal_weight",
+      "sha256": "3039e651570e89c2b6a5e6d379aa184423a09a6a152c8a31823f555eef9fc992"
+    },
+    {
+      "strategy_id": "baseline_reversal_top10",
+      "sha256": "185b8bdc6dc8403a10c814865501edd43c14fcd9ffb5a6c33967df703a59ff1d"
+    },
+    {
+      "strategy_id": "h9_earnings_yield",
+      "sha256": "2784e0e7c563bd020595e446f726d9f08c30256955c94bb0de9444589e0b1f36"
+    }
+  ]
+}
