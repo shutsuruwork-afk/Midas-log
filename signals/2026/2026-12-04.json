@@ -1,0 +1,10 @@
+{
+  "spec": "midas-forward-v1",
+  "date": "2026-12-04",
+  "entries": [
+    {
+      "strategy_id": "baseline_benchmark_hold_1306",
+      "sha256": "84ce339337ece14604e42aaec4cbdc2f75ea8c48132d6848130683242a328c5a"
+    }
+  ]
+}
